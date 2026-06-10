@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Izmir Transportation and Spatial Analysis Project</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; background-color: #f4f4f9; }
+        h1 { color: #2c3e50; text-align: center; }
+        .icerik-kutusu { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        iframe { width: 100%; height: 600px; border: none; border-radius: 8px; }
+        .kaynaklar { margin-top: 20px; font-size: 0.9em; color: #7f8c8d; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <h1>Bayraklı District Road Impact Area and Transportation Analysis</h1>
+
+    <div class="icerik-kutusu">
+        <p>This project examines the 100-meter buffer zones of major highway transportation axes within the Bayraklı district of İzmir province. The primary objective of the study is to identify strategic stopping points located directly on the main transportation backbone.</p>
+        <p>Within the scope of the project, metric projection transformations, geometric area calculations, and location-based spatial querying (Select by Location) operations were performed using QGIS software. To prevent topological overlaps, buffer zones were merged into a single corridor.</p>
+        <p>On the interactive map below, bus stops within the defined impact corridor are visualized using dynamic labeling and thematic symbology. This creates an analytical model that will serve as a basis for urban transportation planning processes.</p>
+	<p>Ercan AYDURAN</p>
+	<p>Y250212001</p>
+    </div>
+
+    <!-- QGIS2Web haritasını bir çerçeve içinde sayfaya çağırıyoruz -->
+    <div class="icerik-kutusu">
+        <iframe src="harita/index.html"></iframe>
+    </div>
+
+    <div class="kaynaklar">
+        <p><strong>Kullanılan Veri Kaynakları:</strong> İzmir Büyükşehir Belediyesi Açık Veri Portalı, Karayolları Genel Müdürlüğü, İKÇÜ Harita Mühendisliği CBS Laboratuvarı Çalışmaları.</p>
+        <p><em>Hazırlayan: Harita Mühendisi Ercan Ayduran</em></p>
+    </div>
+
+</body>
+</html>
